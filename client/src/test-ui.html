@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Palm Intercom - UI Test</title>
+    <style>
+      body {
+        font-family: "Inter", system-ui, sans-serif;
+        margin: 0;
+        padding: 20px;
+        background-color: #f8fafc;
+      }
+
+      .test-section {
+        background: white;
+        padding: 20px;
+        margin: 20px 0;
+        border-radius: 8px;
+        box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+      }
+
+      .status-badge {
+        padding: 4px 12px;
+        border-radius: 9999px;
+        font-size: 12px;
+        font-weight: 500;
+        display: inline-flex;
+        align-items: center;
+        gap: 4px;
+      }
+
+      .status-complete {
+        background-color: #dcfce7;
+        color: #166534;
+      }
+
+      .status-weight-added {
+        background-color: #fef3c7;
+        color: #92400e;
+      }
+
+      .status-grading {
+        background-color: #fed7aa;
+        color: #c2410c;
+      }
+
+      .status-pending {
+        background-color: #fecaca;
+        color: #991b1b;
+      }
+
+      .grading-summary {
+        color: #dc2626;
+        font-weight: 500;
+      }
+
+      .logo-circle {
+        width: 48px;
+        height: 48px;
+        background-color: #16a34a;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+      }
+
+      .metric-card {
+        background: white;
+        border-radius: 8px;
+        box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+        border: 1px solid #e2e8f0;
+        padding: 24px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+
+      .icon-bg {
+        width: 48px;
+        height: 48px;
+        border-radius: 8px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .icon-bg.blue {
+        background-color: #dbeafe;
+        color: #2563eb;
+      }
+      .icon-bg.green {
+        background-color: #dcfce7;
+        color: #16a34a;
+      }
+      .icon-bg.purple {
+        background-color: #f3e8ff;
+        color: #9333ea;
+      }
+      .icon-bg.orange {
+        background-color: #fed7aa;
+        color: #ea580c;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Palm Intercom - UI Components Test</h1>
+
+    <div class="test-section">
+      <h2>Logo and Branding</h2>
+      <div
+        style="
+          display: flex;
+          align-items: center;
+          gap: 16px;
+          justify-content: center;
+        "
+      >
+        <div class="logo-circle">🌿</div>
+        <div style="text-align: center">
+          <h1
+            style="
+              font-size: 24px;
+              font-weight: bold;
+              background: linear-gradient(to right, #16a34a, #22c55e);
+              -webkit-background-clip: text;
+              -webkit-text-fill-color: transparent;
+              margin: 0;
+            "
+          >
+            Palm Intercom
+          </h1>
+          <p style="font-size: 14px; color: #64748b; margin: 4px 0 0 0">
+            Streamlined workflow management for palm fruit processing
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="test-section">
+      <h2>Status Badges</h2>
+      <div style="display: flex; gap: 12px; flex-wrap: wrap">
+        <span class="status-badge status-complete">Complete</span>
+        <span class="status-badge status-weight-added">Weight Added</span>
+        <span class="status-badge status-grading">Grading</span>
+        <span class="status-badge status-pending">Pending</span>
+      </div>
+    </div>
+
+    <div class="test-section">
+      <h2>Grading Summary</h2>
+      <p>
+        Sample grading data: <span class="grading-summary">25 | 5 | 5 | 3</span>
+      </p>
+    </div>
+
+    <div class="test-section">
+      <h2>Metric Cards</h2>
+      <div
+        style="
+          display: grid;
+          grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+          gap: 24px;
+        "
+      >
+        <div class="metric-card">
+          <div>
+            <p
+              style="
+                font-size: 14px;
+                font-weight: 500;
+                color: #64748b;
+                margin: 0 0 4px 0;
+              "
+            >
+              Total Entries
+            </p>
+            <p
+              style="
+                font-size: 32px;
+                font-weight: bold;
+                color: #0f172a;
+                margin: 0;
+              "
+            >
+              12
+            </p>
+          </div>
+          <div class="icon-bg blue">📦</div>
+        </div>
+
+        <div class="metric-card">
+          <div>
+            <p
+              style="
+                font-size: 14px;
+                font-weight: 500;
+                color: #64748b;
+                margin: 0 0 4px 0;
+              "
+            >
+              Completed
+            </p>
+            <p
+              style="
+                font-size: 32px;
+                font-weight: bold;
+                color: #0f172a;
+                margin: 0;
+              "
+            >
+              8
+            </p>
+          </div>
+          <div class="icon-bg green">✅</div>
+        </div>
+
+        <div class="metric-card">
+          <div>
+            <p
+              style="
+                font-size: 14px;
+                font-weight: 500;
+                color: #64748b;
+                margin: 0 0 4px 0;
+              "
+            >
+              Total Weight
+            </p>
+            <p
+              style="
+                font-size: 32px;
+                font-weight: bold;
+                color: #0f172a;
+                margin: 0;
+              "
+            >
+              245.5 kg
+            </p>
+          </div>
+          <div class="icon-bg purple">⚖️</div>
+        </div>
+
+        <div class="metric-card">
+          <div>
+            <p
+              style="
+                font-size: 14px;
+                font-weight: 500;
+                color: #64748b;
+                margin: 0 0 4px 0;
+              "
+            >
+              In Progress
+            </p>
+            <p
+              style="
+                font-size: 32px;
+                font-weight: bold;
+                color: #0f172a;
+                margin: 0;
+              "
+            >
+              4
+            </p>
+          </div>
+          <div class="icon-bg orange">🕐</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="test-section">
+      <h2>Sample Table Data</h2>
+      <table
+        style="
+          width: 100%;
+          border-collapse: collapse;
+          background: white;
+          border-radius: 8px;
+          overflow: hidden;
+          box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+        "
+      >
+        <thead>
+          <tr style="background-color: #f8fafc">
+            <th
+              style="
+                padding: 12px 24px;
+                text-align: left;
+                font-size: 12px;
+                font-weight: 500;
+                color: #64748b;
+                text-transform: uppercase;
+                letter-spacing: 0.05em;
+                border-bottom: 1px solid #e2e8f0;
+              "
+            >
+              Farmer Code
+            </th>
+            <th
+              style="
+                padding: 12px 24px;
+                text-align: left;
+                font-size: 12px;
+                font-weight: 500;
+                color: #64748b;
+                text-transform: uppercase;
+                letter-spacing: 0.05em;
+                border-bottom: 1px solid #e2e8f0;
+              "
+            >
+              Weight (kg)
+            </th>
+            <th
+              style="
+                padding: 12px 24px;
+                text-align: left;
+                font-size: 12px;
+                font-weight: 500;
+                color: #64748b;
+                text-transform: uppercase;
+                letter-spacing: 0.05em;
+                border-bottom: 1px solid #e2e8f0;
+              "
+            >
+              Grading Summary
+            </th>
+            <th
+              style="
+                padding: 12px 24px;
+                text-align: left;
+                font-size: 12px;
+                font-weight: 500;
+                color: #64748b;
+                text-transform: uppercase;
+                letter-spacing: 0.05em;
+                border-bottom: 1px solid #e2e8f0;
+              "
+            >
+              Cluster
+            </th>
+            <th
+              style="
+                padding: 12px 24px;
+                text-align: left;
+                font-size: 12px;
+                font-weight: 500;
+                color: #64748b;
+                text-transform: uppercase;
+                letter-spacing: 0.05em;
+                border-bottom: 1px solid #e2e8f0;
+              "
+            >
+              Status
+            </th>
+            <th
+              style="
+                padding: 12px 24px;
+                text-align: left;
+                font-size: 12px;
+                font-weight: 500;
+                color: #64748b;
+                text-transform: uppercase;
+                letter-spacing: 0.05em;
+                border-bottom: 1px solid #e2e8f0;
+              "
+            >
+              Timestamp
+            </th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom: 1px solid #f1f5f9">
+            <td
+              style="
+                padding: 16px 24px;
+                font-weight: 500;
+                color: #0f172a;
+                border-bottom: 1px solid #f1f5f9;
+              "
+            >
+              PF001
+            </td>
+            <td
+              style="
+                padding: 16px 24px;
+                color: #0f172a;
+                border-bottom: 1px solid #f1f5f9;
+              "
+            >
+              120 kg
+            </td>
+            <td
+              style="
+                padding: 16px 24px;
+                color: #0f172a;
+                border-bottom: 1px solid #f1f5f9;
+              "
+            >
+              <span class="grading-summary">25 | 5 | 5 | 3</span>
+            </td>
+            <td
+              style="
+                padding: 16px 24px;
+                color: #0f172a;
+                border-bottom: 1px solid #f1f5f9;
+              "
+            >
+              C1
+            </td>
+            <td
+              style="
+                padding: 16px 24px;
+                color: #0f172a;
+                border-bottom: 1px solid #f1f5f9;
+              "
+            >
+              <span class="status-badge status-complete">Complete</span>
+            </td>
+            <td
+              style="
+                padding: 16px 24px;
+                color: #64748b;
+                font-size: 14px;
+                border-bottom: 1px solid #f1f5f9;
+              "
+            >
+              1/15/2024, 8:30:00 AM
+            </td>
+          </tr>
+          <tr style="border-bottom: 1px solid #f1f5f9">
+            <td
+              style="
+                padding: 16px 24px;
+                font-weight: 500;
+                color: #0f172a;
+                border-bottom: 1px solid #f1f5f9;
+              "
+            >
+              PF002
+            </td>
+            <td
+              style="
+                padding: 16px 24px;
+                color: #0f172a;
+                border-bottom: 1px solid #f1f5f9;
+              "
+            >
+              145 kg
+            </td>
+            <td
+              style="
+                padding: 16px 24px;
+                color: #0f172a;
+                border-bottom: 1px solid #f1f5f9;
+              "
+            >
+              <span class="grading-summary">30 | 20 | 8 | 2</span>
+            </td>
+            <td
+              style="
+                padding: 16px 24px;
+                color: #0f172a;
+                border-bottom: 1px solid #f1f5f9;
+              "
+            >
+              <button
+                style="
+                  color: #2563eb;
+                  background: none;
+                  border: none;
+                  font-weight: 500;
+                  font-size: 14px;
+                  cursor: pointer;
+                "
+              >
+                Enter cluster (
+              </button>
+            </td>
+            <td
+              style="
+                padding: 16px 24px;
+                color: #0f172a;
+                border-bottom: 1px solid #f1f5f9;
+              "
+            >
+              <span class="status-badge status-weight-added">Weight Added</span>
+            </td>
+            <td
+              style="
+                padding: 16px 24px;
+                color: #64748b;
+                font-size: 14px;
+                border-bottom: 1px solid #f1f5f9;
+              "
+            >
+              1/15/2024, 9:15:00 AM
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p style="text-align: center; color: #64748b; margin-top: 40px">
+      🎉 Modern UI Implementation Complete! All components are styled and ready
+      for use.
+    </p>
+  </body>
+</html>
